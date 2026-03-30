@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DASA — הופכים רעיונות למכירות</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700&family=Assistant:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">DASA<span class="dot">.</span></a>
+      <div class="nav-links">
+        <a href="#solution">שירותים</a>
+        <a href="#how">תהליך</a>
+        <a href="#comparison">למה DASA</a>
+        <a href="#packages">חבילות</a>
+      </div>
+      <a href="#packages" class="btn btn-nav">התחל עכשיו</a>
+      <button class="nav-burger" id="navBurger" aria-label="תפריט">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#solution">שירותים</a>
+      <a href="#how">תהליך</a>
+      <a href="#comparison">למה DASA</a>
+      <a href="#packages">חבילות</a>
+      <a href="#packages" class="btn btn-primary">התחל עכשיו</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-noise"></div>
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+      <div class="hero-blob blob-3"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-orb"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        שיווק דיגיטלי Done-For-You
+      </div>
+      <h1 class="hero-title">
+        <span class="line-reveal">אתה בונה</span>
+        <span class="line-reveal delay-1">את החלום.</span>
+        <span class="line-reveal delay-2 gradient-text">אנחנו מוכרים אותו.</span>
+      </h1>
+      <p class="hero-sub reveal-fade delay-3">אתרים ממירים + קופירייט פסיכולוגי + פרסומות שעוצרות גלילה.<br/>הכל Done For You — בזמן שאתה מתמקד בצמיחה.</p>
+      <div class="hero-btns reveal-fade delay-4">
+        <a href="#packages" class="btn btn-primary btn-glow">
+          <span>צפה בחבילות</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#proof" class="btn btn-ghost">ראה תוצאות אמיתיות</a>
+      </div>
+      <div class="hero-stats reveal-fade delay-5">
+        <div class="stat-pill">
+          <span class="stat-num" data-target="4" data-suffix="+">4+</span>
+          <span class="stat-label">שנות ניסיון</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-pill">
+          <span class="stat-num" data-target="100" data-suffix="%">96%</span>
+          <span class="stat-label">שביעות רצון</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-pill">
+          <span class="stat-num" data-target="7" data-suffix=" ימים">3 ימים</span>
+          <span class="stat-label">זמן אספקה ממוצע</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-track">
+        <div class="scroll-thumb"></div>
+      </div>
+      <span>גלול למטה</span>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="problem" id="problem">
+    <div class="container">
+      <div class="section-tag">הבעיה שמוחקת לך כסף</div>
+      <h2 class="section-title">אתה לא מרוויח מספיק?<br/><span class="gradient-text">זה לא בגלל המוצר שלך.</span></h2>
+      <p class="section-sub">רוב העסקים מפסידים לקוחות לא בגלל שהמוצר גרוע — אלא בגלל שהם לא יודעים לתקשר את הערך שלו נכון.</p>
+      <div class="pain-grid">
+        <div class="pain-card" data-index="0">
+          <div class="pain-icon-wrap">
+            <div class="pain-icon">📉</div>
+          </div>
+          <h3>מודעות שבוזבזות תקציב</h3>
+          <p>אתה שורף כסף על פרסום אבל האנשים הנכונים לא עוצרים. המסר פשוט לא מדבר אל הכאב שלהם.</p>
+          <div class="pain-card-glow"></div>
+        </div>
+        <div class="pain-card" data-index="1">
+          <div class="pain-icon-wrap">
+            <div class="pain-icon">🛒</div>
+          </div>
+          <h3>תנועה ללא מכירות</h3>
+          <p>אנשים מגיעים לאתר — ועוזבים תוך שניות. האתר שלך לא בנוי לשכנע, לא בנוי לבטוח, לא בנוי למכור.</p>
+          <div class="pain-card-glow"></div>
+        </div>
+        <div class="pain-card" data-index="2">
+          <div class="pain-icon-wrap">
+            <div class="pain-icon">🌀</div>
+          </div>
+          <h3>שיתוק החלטות</h3>
+          <p>יותר מדי כלים, יועצים סותרים, ואין מושג מאיפה להתחיל. התוצאה: פעולה אפסית ועסק שנתקע.</p>
+          <div class="pain-card-glow"></div>
+        </div>
+      </div>
+      <div class="problem-cta">
+        <a href="#solution" class="btn btn-primary">הנה הפתרון שלנו ←</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="solution" id="solution">
+    <div class="container">
+      <div class="section-tag">הפתרון שלנו</div>
+      <h2 class="section-title">מערכת שיווקית שלמה.<br/><span class="gradient-text">מחשבה אחת עד מכירה.</span></h2>
+      <p class="section-sub">אנחנו לא "עוד סוכנות". אנחנו שותפים לצמיחה שלך — עם כלי AI, פסיכולוגיית קנייה ועיצוב שמכריח לפעולה.</p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-num">01</div>
+          <div class="feature-icon">🖥️</div>
+          <h3>אתר שמוכר בשבילך</h3>
+          <p>כל אלמנט — כפתור, כותרת, תמונה — מתוכנן על בסיס עקרונות פסיכולוגיים שמניעים אנשים לפעולה. זה לא אתר יפה. זה מכונת מכירות.</p>
+          <div class="feature-tag">Done-For-You</div>
+        </div>
+        <div class="feature-card feature-card--highlight">
+          <div class="feature-num">02</div>
+          <div class="feature-icon">🧠</div>
+          <h3>קופירייט שחודר לראש</h3>
+          <p>מילים שמדברות אל הכאב הפנימי של הלקוח שלך. אנחנו משתמשים בטריגרים אמוציונליים, הוכחה חברתית ומסגור מחיר שהופכים "אולי" ל-"כן, עכשיו".</p>
+          <div class="feature-tag">הכי מבוקש</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-num">03</div>
+          <div class="feature-icon">🎬</div>
+          <h3>פרסומות שעוצרות גלילה</h3>
+          <p>תוכן וידאו שנבנה עם הוק חד, סיפור שמחבר ו-CTA שלא אפשר להתעלם ממנו. הפקה AI-first עם חשיבה אנושית.</p>
+          <div class="feature-tag">AI-Powered</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-num">04</div>
+          <div class="feature-icon">📊</div>
+          <h3>אסטרטגיה ברורה</h3>
+          <p>תוכנית שיווקית מדויקת מהיום הראשון. אנחנו ממפים את המשפך, מגדירים יעדים ומבצעים — ללא ניחושים.</p>
+          <div class="feature-tag">Data-Driven</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE DO IT -->
+  <section class="method" id="method">
+    <div class="container">
+      <div class="section-tag">הגישה שלנו</div>
+      <h2 class="section-title">הקופירייט שלנו<br/><span class="gradient-text">לא מנחש — מחקר.</span></h2>
+      <p class="section-sub">בעוד שאחרים כותבים מה שנשמע טוב, אנחנו כותבים מה שמוכח שעובד. הנה תהליך הכתיבה שלנו:</p>
+      <div class="method-grid">
+        <div class="method-step">
+          <div class="method-icon">🔍</div>
+          <div class="method-content">
+            <div class="method-num">שלב 1</div>
+            <h3>חקר קהל עמוק</h3>
+            <p>אנחנו קוראים ביקורות, פורומים ושיחות של הלקוחות האידיאליים שלך. מוצאים את המילים שהם משתמשים בהן כשהם מדברים על הכאב שלהם — ואז כותבים בדיוק את המילים האלה.</p>
+          </div>
+        </div>
+        <div class="method-step">
+          <div class="method-icon">🎯</div>
+          <div class="method-content">
+            <div class="method-num">שלב 2</div>
+            <h3>פסיכולוגיית קנייה</h3>
+            <p>אנחנו מיישמים עקרונות כמו Social Proof, Scarcity, Authority ו-Pain Agitation. כל משפט נועד לדחוף לקראת ההחלטה — בצורה אתית ואמיתית.</p>
+          </div>
+        </div>
+        <div class="method-step">
+          <div class="method-icon">⚡</div>
+          <div class="method-content">
+            <div class="method-num">שלב 3</div>
+            <h3>מבנה AIDA מדויק</h3>
+            <p>Attention → Interest → Desire → Action. כל עמוד בנוי בצורה שמובילה את הגולש בדיוק לאן שאתה רוצה — בלי ניחושים ובלי "נשמע יפה".</p>
+          </div>
+        </div>
+        <div class="method-step">
+          <div class="method-icon">🔄</div>
+          <div class="method-content">
+            <div class="method-num">שלב 4</div>
+            <h3>אופטימיזציה מתמדת</h3>
+            <p>אנחנו לא עוזבים אחרי המסירה. בודקים, משפרים ומתקנים עד שהמספרים מוכיחים שהעבודה עובדת.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- SOCIAL PROOF -->
+  <section class="proof" id="proof">
+    <div class="container">
+      <div class="section-tag">תוצאות אמיתיות</div>
+      <h2 class="section-title">לקוחות מדברים.<br/><span class="gradient-text">המספרים מוכיחים.</span></h2>
+      <p class="proof-sub">ביקורות אמיתיות מאנשים שעברו את התהליך ורואים תוצאות</p>
+
+      
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">ממליץ מאוד על DASA — ממש מקצוענים בקופירייט. ממש מספר 1.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">י</div>
+            <div class="author-info">
+              <span class="author-name">יוסף דנאן</span>
+              <span class="author-tag">לקוח מרוצה</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial-quote">"</div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">האמת שקראתי הכל והפנמתי ואתם פשוט מטורפים עם הקופירייט והעיצוב — עשיתם עבודה ששווה הרבה כסף. הייתי ממליץ עליכם לכל אחד שרוצה להתחיל וכאלה שאין להם מכירות. באמת מעריך.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">א</div>
+            <div class="author-info">
+              <span class="author-name">אלמוג אטר</span>
+              <span class="author-tag">בעל חנות איקומרס</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">חייב לפרגן ל-DASA. עשו לי UX וקופירייט על האתר שלי ופתחו לי את הראש ברמות. הראו לי איפה אני מפסיד כסף בלי לשים לב. מי שרציני לגבי העסק שלו ורוצה יותר מכירות — ממליץ לעבוד איתם.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">ז</div>
+            <div class="author-info">
+              <span class="author-name">זהר ברגר</span>
+              <span class="author-tag">יזם דיגיטלי</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"</div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">אחרי שישבו איתי על האתר שלי, הציעו לעשות לי סרטון במחיר של פיצה משפחתית. תוך יום וחצי כבר היה לי סרטון עם קריאייטיב פסיכי. שאפו ענק 🏆👑</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">מ</div>
+            <div class="author-info">
+              <span class="author-name">מאור צדוק</span>
+              <span class="author-tag">בעל חנות איקומרס</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="#packages" class="btn btn-primary btn-glow">אני רוצה גם תוצאות כאלה</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="container">
+      <div class="section-tag">תהליך העבודה</div>
+      <h2 class="section-title">פשוט כמו <span class="gradient-text">1, 2, 3</span></h2>
+      <p class="section-sub">אנחנו עושים את הכבד. אתה נהנה מהתוצאות.</p>
+      <div class="steps-wrap">
+        <div class="steps-line"></div>
+        <div class="steps-row">
+          <div class="step-card">
+            <div class="step-badge">01</div>
+            <div class="step-icon">💡</div>
+            <h3>שלח את הרעיון שלך</h3>
+            <p>ספר לנו על החזון, המוצר והמטרה. שיחת אפיון קצרה ב-WhatsApp — ואנחנו מטפלים בהכל.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-badge">02</div>
+            <div class="step-icon">⚙️</div>
+            <h3>אנחנו בונים הכל</h3>
+            <p>אתר, קופי, פרסומות, אסטרטגיה — הצוות שלנו בונה את כל הנוכחות הדיגיטלית שלך תוך ימים ספורים.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-badge">03</div>
+            <div class="step-icon">🚀</div>
+            <h3>אתה מקבל לקוחות</h3>
+            <p>המערכת עולה לאוויר ומתחילה לעבוד. אתה יכול לשב בנוח ולצפות בהכנסות מגיעות.</p>
+          </div>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="#packages" class="btn btn-primary">התחל עכשיו</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       WHY DASA — Dark section
+  ═══════════════════════════════ -->
+  <section class="why" id="why" aria-label="למה DASA">
+    <div class="why-bg" aria-hidden="true"></div>
+    <div class="container why-inner">
+      <div class="why-text">
+        <div class="section-tag">למה אנחנו</div>
+        <h2 class="editorial-title light">בנוי לדבר אחד:<br/><em>הצמיחה שלך.</em></h2>
+        <ul class="why-list" aria-label="יתרונות DASA">
+          <li class="reveal-item">
+            <div class="why-check" aria-hidden="true">✓</div>
+            <div>
+              <strong>Done-for-you לגמרי</strong>
+              <span>אנחנו מטפלים בהכל מקצה לקצה — ללא עומס עליך</span>
+            </div>
+          </li>
+          <li class="reveal-item">
+            <div class="why-check" aria-hidden="true">✓</div>
+            <div>
+              <strong>מוכוון תוצאות בלבד</strong>
+              <span>כל החלטה — כל מילה, כל עיצוב — נועדה להניע מכירות</span>
+            </div>
+          </li>
+          <li class="reveal-item">
+            <div class="why-check" aria-hidden="true">✓</div>
+            <div>
+              <strong>ביצוע מהיר ויעיל</strong>
+              <span>חי תוך 7-14 ימים. לא חודשים של המתנה וסיבוב</span>
+            </div>
+          </li>
+          <li class="reveal-item">
+            <div class="why-check" aria-hidden="true">✓</div>
+            <div>
+              <strong>פסיכולוגיה + AI</strong>
+              <span>שיטות מתקדמות שמייצרות המרות — לא רק נוכחות</span>
+            </div>
+          </li>
+        </ul>
+        <a href="#packages" class="btn btn-primary btn-glow">צפה בחבילות</a>
+      </div>
+      <div class="why-visual" aria-hidden="true">
+        <div class="why-big-text">DASA<span class="dot">.</span></div>
+        <div class="why-tagline">Growth Agency</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="packages" id="packages">
+    <div class="container">
+      <div class="section-tag">מחירים</div>
+      <h2 class="section-title">בחר את <span class="gradient-text">החבילה שלך</span></h2>
+      <p class="packages-sub">אנחנו לא מאמינים בפתרונות מדף. בואו נתפור לכם חבילה מדויקת שצומחת יחד עם העסק. שלחו הודעה לקבלת תיק העבודות ושיחת אפיון קצרה.</p>
+
+      <!-- WEBSITE PACKAGES -->
+      <div class="pkg-section">
+        <div class="pkg-section-header">
+          <div class="pkg-section-icon">🖥️</div>
+          <div>
+            <h3 class="pkg-section-title">חבילות לפיתוח האתר</h3>
+            <p class="pkg-section-desc">נוכחות דיגיטלית שמוכרת 24/7 — אתר מקצועי, קופי ממיר ועיצוב שבנוי להמרות.</p>
+          </div>
+        </div>
+        <div class="pkg-slider-wrap">
+          <button class="pkg-btn pkg-prev" data-target="web-slider" aria-label="הקודם">‹</button>
+          <div class="pkg-viewport">
+            <div class="pkg-track" id="web-slider">
+              <div class="pkg-slide">
+                <div class="price-card price-card--premium">
+                  <div class="price-header">
+                    <div class="price-tier">מ-0 למכירות</div>
+                    <p class="price-desc">החבילה הכי מקיפה — בונים לך את הכל מאפס ועד מכירה ראשונה</p>
+                  </div>
+                  <ul class="price-features">
+                    <li>✓ מציאת מוצר מנצח וחיפוש אחר מתחרים</li>
+                    <li>✓ חקר שוק מעמיק והשגת תובנות</li>
+                    <li>✓ שיחות אסטרטגיה חודשיות</li>
+                    <li>✓ עיצוב אתר בעזרת ערכת נושא מיוחדת</li>
+                    <li>✓ קופירייט מקצועי לכל עמוד באתר</li>
+                    <li>✓ יצירת הצעת ערך שאי אפשר לסרב לה</li>
+                    <li>✓ לימוד טריקים פסיכולוגיים</li>
+                    <li>✓ תסריט מקצועי ל-2 פרסומות</li>
+                    <li>✓ עריכה ל-2 פרסומות</li>
+                    <li>✓ יצירת שם קליט ולוגו לחנות</li>
+                    <li>✓ כלי AI מתקדמים לתמונות</li>
+                    <li>✓ קוד לחיסכון בעלויות צד ג'</li>
+                  </ul>
+                  <a href="https://wa.me/972556863690?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%90%D7%AA%20%D7%94%D7%97%D7%91%D7%99%D7%9C%D7%94%20%D7%9E0%20%D7%9C%D7%9E%D7%9B%D7%99%D7%A8%D7%95%D7%AA" target="_blank" class="btn btn-gold btn-pkg">לעוד פרטים — מחיר: 1,355 ש"ח</a>
+                </div>
+              </div>
+              <div class="pkg-slide">
+                <div class="price-card price-card--pro">
+                  <div class="popular-badge">הכי פופולרי</div>
+                  <div class="price-header">
+                    <div class="price-tier">בניית אתר + קופירייט</div>
+                    <p class="price-desc">תפסיקו לאבד לקוחות רגע לפני הסליקה. הפכו תנועה למכירות בפועל.</p>
+                  </div>
+                  <ul class="price-features">
+                    <li>✓ בניית אתר בעזרת ערכת נושא מיוחדת</li>
+                    <li>✓ קופירייט פסיכולוגי עמוק לכל עמוד</li>
+                    <li>✓ לימוד טריקים פסיכולוגיים</li>
+                    <li>✓ חקר שוק מעמיק והשגת תובנות</li>
+                    <li>✓ עריכת ועיצוב תמונות בכלי AI מתקדמים</li>
+                    <li>✓ תוספים מיוחדים לאתר בעזרת קוד</li>
+                    <li>✓ בניית הצעת ערך שאי אפשר לסרב לה</li>
+                  </ul>
+                  <a href="https://wa.me/972556863690?text=%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%90%D7%AA%20%D7%94%D7%97%D7%91%D7%99%D7%9C%D7%94%20%D7%91%D7%A0%D7%99%D7%99%D7%AA%20%D7%90%D7%AA%D7%A8%20%2B%20%D7%A7%D7%95%D7%A4%D7%99%D7%A8%D7%99%D7%99%D7%98%D7%99%D7%A0%D7%92" target="_blank" class="btn btn-primary btn-pkg">לעוד פרטים — מחיר: 799 ש"ח</a>
+                </div>
+              </div>
+              <div class="pkg-slide">
+                <div class="price-card">
+                  <div class="price-header">
+                    <div class="price-tier">קופירייט לעמוד</div>
+                    <p class="price-desc">הופכים מבקרים אקראיים ללקוחות משלמים עם קופי שמוכר.</p>
+                  </div>
+                  <ul class="price-features">
+                    <li>✓ קופי מקצועי ומשכנע לכל העמוד</li>
+                    <li>✓ יצירת הצעת ערך שאי אפשר לסרב לה</li>
+                    <li>✓ חקר שוק מעמיק על קהל היעד</li>
+                    <li>✓ לימוד טריקים פסיכולוגיים</li>
+                    <li>✓ ביקורת UX לאתר — מתנה בחינם לרוכשים</li>
+                  </ul>
+                  <a href="https://wa.me/972556863690?text=%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%90%D7%AA%20%D7%97%D7%91%D7%99%D7%9C%D7%AA%20%D7%A7%D7%95%D7%A4%D7%99%D7%A8%D7%99%D7%99%D7%98%20%D7%9C%D7%A2%D7%9E%D7%95%D7%93" target="_blank" class="btn btn-outline btn-pkg">לעוד פרטים — מחיר: 126 ש"ח</a>
+                </div>
+              </div>
+              <div class="pkg-slide">
+                <div class="price-card">
+                  <div class="price-header">
+                    <div class="price-tier">בניית אתר</div>
+                    <p class="price-desc">הקמת התשתית הדיגיטלית שלכם: אתר שעובד בשבילכם 24/7.</p>
+                  </div>
+                  <ul class="price-features">
+                    <li>✓ פיתוח אתר על ידי ערכת נושא מיוחדת</li>
+                    <li>✓ יצירה ועריכת תמונות בכלי AI מתקדמים</li>
+                    <li>✓ חקר שוק מעמיק על קהל היעד</li>
+                    <li>✓ לימוד טריקים פסיכולוגיים</li>
+                    <li>✓ תוספים מיוחדים לאתר בעזרת קוד</li>
+                  </ul>
+                  <a href="https://wa.me/972556863690?text=%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%90%D7%AA%20%D7%97%D7%91%D7%9C%D7%99%D7%AA%20%D7%94%D7%91%D7%A0%D7%99%D7%99%D7%AA%20%D7%90%D7%AA%D7%A8" target="_blank" class="btn btn-outline btn-pkg">לעוד פרטים — מחיר: 799 ש"ח</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="pkg-btn pkg-next" data-target="web-slider" aria-label="הבא">›</button>
+        </div>
+        <div class="pkg-dots" id="web-dots"></div>
+      </div>
+
+      <!-- ADS PACKAGES -->
+      <div class="pkg-section">
+        <div class="pkg-section-header">
+          <div class="pkg-section-icon">🎬</div>
+          <div>
+            <h3 class="pkg-section-title">חבילות ליצירת פרסומת</h3>
+            <p class="pkg-section-desc">סרטונים ותסריטים שמייצרים זרם לקוחות — מבוסס פסיכולוגיית מכירות ו-AI.</p>
+          </div>
+        </div>
+        <div class="pkg-slider-wrap">
+          <button class="pkg-btn pkg-prev" data-target="ads-slider" aria-label="הקודם">‹</button>
+          <div class="pkg-viewport">
+            <div class="pkg-track" id="ads-slider">
+              <div class="pkg-slide">
+                <div class="price-card price-card--pro">
+                  <div class="popular-badge">הכי פופולרי</div>
+                  <div class="price-header">
+                    <div class="price-tier">תסריט + קריאייטיב לפרסומת</div>
+                    <p class="price-desc">פרסומת מלאה שמייצרת זרם לקוחות רלוונטיים לעסק שלכם.</p>
+                  </div>
+                  <ul class="price-features">
+                    <li>✓ תסריט מקצועי שממקסם משיכת לקוחות</li>
+                    <li>✓ עריכת סרטון 30–90 שניות</li>
+                    <li>✓ לימוד טריקים פסיכולוגיים</li>
+                    <li>✓ חקר שוק מעמיק והשגת תובנות</li>
+                    <li>✓ עריכת ועיצוב תמונות בכלי AI מתקדמים</li>
+                    <li>✓ ביקורת UX לאתר — בחינם לרוכשים</li>
+                  </ul>
+                  <a href="https://wa.me/972556863690?text=%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%90%D7%AA%20%D7%97%D7%91%D7%99%D7%9C%D7%AA%20%22%D7%AA%D7%A1%D7%A8%D7%99%D7%98%20%2B%20%D7%A7%D7%A8%D7%90%D7%99%D7%99%D7%98%D7%99%D7%91%20%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%AA%22" target="_blank" class="btn btn-primary btn-pkg">לעוד פרטים — מחיר: 185 ש"ח</a>
+                </div>
+              </div>
+              <div class="pkg-slide">
+                <div class="price-card">
+                  <div class="price-header">
+                    <div class="price-tier">יצירת תסריט לפרסומת</div>
+                    <p class="price-desc">זיקוק המסר השיווקי שלכם לסיפור משכנע שמניע לפעולה מיידית.</p>
+                  </div>
+                  <ul class="price-features">
+                    <li>✓ יצירת תסריט משכנע לפרסומת</li>
+                    <li>✓ חקר שוק מעמיק על קהל היעד</li>
+                    <li>✓ לימוד טריקים פסיכולוגיים</li>
+                  </ul>
+                  <a href="https://wa.me/972556863690?text=%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%90%D7%AA%20%D7%97%D7%91%D7%99%D7%9C%D7%AA%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%AA%20%D7%AA%D7%A1%D7%A8%D7%99%D7%98%20%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%AA" target="_blank" class="btn btn-outline btn-pkg">לעוד פרטים — מחיר: 85 ש"ח</a>
+                </div>
+              </div>
+              <div class="pkg-slide">
+                <div class="price-card">
+                  <div class="price-header">
+                    <div class="price-tier">יצירת קריאייטיב</div>
+                    <p class="price-desc">קריאייטיב שעוצר גלילה ומושך עיניים — מהתסריט שלכם לסרטון מוגמר.</p>
+                  </div>
+                  <ul class="price-features">
+                    <li>✓ עריכת סרטון 30–90 שניות</li>
+                    <li>✓ יצירת ועריכת תמונות בכלי AI מתקדמים</li>
+                    <li>✓ יצירת הוק מושך מהתסריט</li>
+                  </ul>
+                  <a href="https://wa.me/972556863690?text=%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%90%D7%AA%20%D7%97%D7%91%D7%99%D7%9C%D7%AA%20%D7%99%D7%A6%D7%99%D7%A8%D7%AA%20%D7%A7%D7%A8%D7%90%D7%99%D7%99%D7%98%D7%99%D7%91%20%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9E%D7%AA" target="_blank" class="btn btn-outline btn-pkg">לעוד פרטים — מחיר: 185 ש"ח</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="pkg-btn pkg-next" data-target="ads-slider" aria-label="הבא">›</button>
+        </div>
+        <div class="pkg-dots" id="ads-dots"></div>
+      </div>
+
+      <!-- FREE CARD -->
+      <div class="free-card">
+        <div class="free-badge">נשאר רק 4 מקומות — אל תפספס!</div>
+        <div class="free-content">
+          <div class="free-icon">🎁</div>
+          <div class="free-text">
+            <div class="free-tier">בחינם לחלוטין</div>
+            <p class="free-desc">ביקורת UX לאתר שלך — נגלה איפה אתה מפסיד כסף בלי לדעת</p>
+          </div>
+        </div>
+        <a href="https://wa.me/972556863690?text=אני רוצה ביקורת UX חינם" target="_blank" class="btn btn-primary free-btn">קבל ביקורת חינם</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta" id="cta">
+    <div class="final-bg">
+      <div class="final-blob fb1"></div>
+      <div class="final-blob fb2"></div>
+      <div class="final-noise"></div>
+    </div>
+    <div class="container final-content">
+      <div class="section-tag light">מוכן לצעד הבא?</div>
+      <h2 class="final-title">תפסיק לדחות.<br/>תתחיל לקבל מכירות.</h2>
+      <p class="final-sub">רוב האנשים נשארים בשלב הרעיון. מעטים עוברים לשלב הביצוע — ושם הכסף נמצא. אם אתה רוצה עסק דיגיטלי אמיתי, לא עוד רעיון במגירה, אנחנו כאן כדי לבנות אותו איתך.</p>
+      <a href="#packages" class="btn btn-primary btn-xl btn-glow">בחר את החבילה שלך</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-tag">צרו קשר</div>
+      <h2 class="section-title">נשמח לשמוע ממך <span class="gradient-text">🙌</span></h2>
+      <p class="contact-sub">בחר את הדרך הנוחה לך — אנחנו זמינים בכל הפלטפורמות</p>
+      <div class="contact-grid">
+        <a href="https://wa.me/972556863690?text=אני רוצה להתחיל" target="_blank" class="contact-card contact-card--wa">
+          <div class="contact-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <div class="contact-info">
+            <div class="contact-label">וואטסאפ</div>
+            <div class="contact-value">055-686-3690</div>
+          </div>
+          <div class="contact-arrow">←</div>
+        </a>
+        <a href="https://www.tiktok.com/@dasa.ecommerce?is_from_webapp=1&sender_device=pc" target="_blank" class="contact-card contact-card--tiktok">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>
+          </div>
+          <div class="contact-info">
+            <div class="contact-label">TikTok</div>
+            <div class="contact-value">@dasa.ecommerce</div>
+          </div>
+          <div class="contact-arrow">←</div>
+        </a>
+        <a href="https://www.instagram.com/dasa.ecommerce?igsh=aGF0OTMyazliZHBs" target="_blank" class="contact-card contact-card--ig">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </div>
+          <div class="contact-info">
+            <div class="contact-label">Instagram</div>
+            <div class="contact-value">@dasa.ecommerce</div>
+          </div>
+          <div class="contact-arrow">←</div>
+        </a>
+        <a href="mailto:dasa.ecommerce.c@gmail.com" class="contact-card contact-card--email">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <div class="contact-info">
+            <div class="contact-label">אימייל</div>
+            <div class="contact-value">dasa.ecommerce.c@gmail.com</div>
+          </div>
+          <div class="contact-arrow">←</div>
+        </a>
+      </div>
+    </div>
+  </section>
+<!-- ═══════════════════════════════
+       FAQ
+  ═══════════════════════════════ -->
+  <section class="faq" id="faq" aria-label="שאלות נפוצות">
+    <div class="container">
+      <div class="editorial-header editorial-header--centered">
+        <div class="section-tag">שאלות נפוצות</div>
+        <h2 class="section-title fade-up visible">יש לך שאלות?<br/><em class="gradient-text">יש לנו תשובות.</em></h2>
+      </div>
+      <div class="faq-list" role="list">
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+            <span>כמה זמן לוקח לסיים פרויקט?</span>
+            <div class="faq-chevron" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-answer" id="faq-answer-1" role="region" aria-hidden="true">את רוב הפרויקטים שלנו לוקח יום עד 14 ימים אם אין עיכובים, תלוי בחבילה שבחרת. בכל שלב אנחנו מעדכנים אותך — רק אם אתה מרוצה ממשיכים.</div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+            <span>מה קורה אחרי שאני בוחר חבילה?</span>
+            <div class="faq-chevron" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-answer" id="faq-answer-2" role="region" aria-hidden="true">לאחר פנייה ראשונית בוואטסאפ, נקיים שיחת אפיון קצרה להבנת הצרכים שלך. לאחר מכן נשלח לך הצעה מסודרת ונתחיל בעבודה ברגע שתאשר. כל התהליך פשוט ושקוף.</div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3">
+            <span>האם צריך ידע טכני כלשהו?</span>
+            <div class="faq-chevron" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-answer" id="faq-answer-3" role="region" aria-hidden="true">לא. כל השירות הוא Done-For-You — אנחנו מטפלים בכל הצד הטכני. כל מה שאתה צריך זה להסביר לנו על המוצר או השירות שלך, והשאר זה עלינו.</div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4">
+            <span>האם יש אחריות על התוצאות?</span>
+            <div class="faq-chevron" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-answer" id="faq-answer-4" role="region" aria-hidden="true">אנחנו מתחייבים לאיכות הביצוע ולמקצועיות. אם משהו לא עומד בציפיות שהוגדרו, נתקן ללא עלות נוספת. אם בחרת בחבילה לפיתוח אתר — אנחנו מתחייבים למכירות תוך 30 יום. אם לא קיבלת — אנחנו מחזירים לך 35% מהמחיר!</div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5">
+            <span>איזה סוגי עסקים עובדים עם DASA?</span>
+            <div class="faq-chevron" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-answer" id="faq-answer-5" role="region" aria-hidden="true">עבדנו עם חנויות דרופשיפינג, עסקים מקומיים, פרילנסרים, מותגי אי-קומרס ויזמים בתחילת דרכם. אם יש לך מוצר או שירות שאתה רוצה למכור אונליין — אנחנו יכולים לעזור.</div>
+        </div>
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-6">
+            <span>האם ניתן לשלב מספר שירותים ביחד?</span>
+            <div class="faq-chevron" aria-hidden="true">+</div>
+          </button>
+          <div class="faq-answer" id="faq-answer-6" role="region" aria-hidden="true">בהחלט. רוב הלקוחות שלנו מתחילים עם חבילה אחת ומוסיפים שירותים לפי הצורך. אנחנו יכולים להרכיב עבורך חבילה מותאמת אישית — שלח לנו הודעה ונסדר הכל.</div>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="https://wa.me/972556863690?text=יש לי שאלה נוספת" target="_blank" rel="noopener noreferrer" class="btn btn-primary" aria-label="שלח שאלה נוספת דרך וואטסאפ">יש לך שאלה נוספת? שלח לנו</a>
+      </div>
+    </div>
+  </section>
+ 
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">DASA<span class="dot">.</span></div>
+      <p class="footer-copy">© 2026 DASA. כל הזכויות שמורות. * האתר נבנה ע"י דוד שמוחה</p>
+      <div class="footer-links">
+        <a href="#packages">חבילות</a>
+        <a href="https://wa.me/972556863690" target="_blank">וואטסאפ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="Script.js"></script>
+</body>
+</html>
